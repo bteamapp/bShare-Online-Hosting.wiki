@@ -43,3 +43,6 @@ Save the crontab file and exit the editor.
 
 ## Conclusion
 You have successfully set up a cron job to automatically delete files older than 10 days in a specific directory. The cron job will run daily at midnight.
+
+
+Make sure to replace placeholder paths with your actual directory paths. This guide assumes basic familiarity with the command line and file paths.
